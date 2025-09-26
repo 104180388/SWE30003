@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "username": "user5",
+        "amount": "+50",
+        "action": "topup",
+        "date": "22/03/2025 21:23:45"
+    },
+    {
+        "id": 2,
+        "username": "user5",
+        "amount": "-50",
+        "action": "withdraw",
+        "date": "22/03/2025 21:24:31"
+    },
+    {
+        "id": 3,
+        "username": "driver1",
+        "amount": "-50",
+        "action": "withdraw",
+        "date": "22/03/2025 21:24:54"
+    },
+    {
+        "id": 4,
+        "username": "user5",
+        "amount": "-50",
+        "action": "withdraw",
+        "date": "22/03/2025 23:30:03"
+    },
+    {
+        "id": 5,
+        "username": "user5",
+        "amount": "-50",
+        "action": "withdraw",
+        "date": "22/03/2025 23:30:05"
+    },
+    {
+        "id": 6,
+        "username": "user5",
+        "amount": "-50",
+        "action": "withdraw",
+        "date": "22/03/2025 23:30:05"
+    }
+]

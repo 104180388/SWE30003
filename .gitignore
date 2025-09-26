@@ -1,0 +1,5 @@
+# folder pycache
+__pycache__/
+test*
+.assets/
+.vscode/

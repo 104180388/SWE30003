@@ -1,0 +1,12 @@
+name: swe30003
+channels:
+  - conda-forge
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+  - https://repo.anaconda.com/pkgs/msys2
+dependencies:
+  - flask
+  - pandas
+  - flask-cors
+  - requests
+  - python-dotenv

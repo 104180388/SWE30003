@@ -1,0 +1,242 @@
+[
+    {
+        "id": 1,
+        "username": "driver1",
+        "password": "driver1",
+        "balance": 280,
+        "status": "available",
+        "location": {
+            "lat": 21.039313,
+            "lon": 105.836687
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 2,
+        "username": "driver2",
+        "password": "driver2",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 21.031562,
+            "lon": 105.840688
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 3,
+        "username": "driver3",
+        "password": "driver3",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 21.024938,
+            "lon": 105.854687
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 4,
+        "username": "driver4",
+        "password": "driver4",
+        "balance": 0,
+        "status": "available",
+        "location": {
+            "lat": 21.030687,
+            "lon": 105.852438
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 5,
+        "username": "driver5",
+        "password": "driver5",
+        "balance": 20,
+        "status": "available",
+        "location": {
+            "lat": 21.005063,
+            "lon": 105.835437
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 6,
+        "username": "driver6",
+        "password": "driver6",
+        "balance": 15,
+        "status": "available",
+        "location": {
+            "lat": 21.007062,
+            "lon": 105.832437
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 7,
+        "username": "driver7",
+        "password": "driver7",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 21.069938,
+            "lon": 105.826313
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 8,
+        "username": "driver8",
+        "password": "driver8",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 21.076813,
+            "lon": 105.814937
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 9,
+        "username": "driver9",
+        "password": "driver9",
+        "balance": 0,
+        "status": "available",
+        "location": {
+            "lat": 21.036938,
+            "lon": 105.773438
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 10,
+        "username": "driver10",
+        "password": "driver10",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 21.031312,
+            "lon": 105.782812
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 11,
+        "username": "driver11",
+        "password": "driver11",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 21.991062,
+            "lon": 105.867437
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 12,
+        "username": "driver12",
+        "password": "driver12",
+        "balance": 0,
+        "status": "available",
+        "location": {
+            "lat": 21.018062,
+            "lon": 105.855312
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 13,
+        "username": "driver13",
+        "password": "driver13",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 20.964188,
+            "lon": 105.854687
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 14,
+        "username": "driver14",
+        "password": "driver14",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 20.969563,
+            "lon": 105.835562
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 15,
+        "username": "driver15",
+        "password": "driver15",
+        "balance": 0,
+        "status": "available",
+        "location": {
+            "lat": 21.044938,
+            "lon": 105.917438
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 16,
+        "username": "driver16",
+        "password": "driver16",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 21.029562,
+            "lon": 105.884812
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 17,
+        "username": "driver17",
+        "password": "driver17",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 21.003188,
+            "lon": 105.814813
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 18,
+        "username": "driver18",
+        "password": "driver18",
+        "balance": 0,
+        "status": "available",
+        "location": {
+            "lat": 21.000188,
+            "lon": 105.829437
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 19,
+        "username": "driver19",
+        "password": "driver19",
+        "balance": 10,
+        "status": "available",
+        "location": {
+            "lat": 20.989688,
+            "lon": 105.751688
+        },
+        "license_plate": "29C1-12345"
+    },
+    {
+        "id": 20,
+        "username": "driver20",
+        "password": "driver20",
+        "balance": 5,
+        "status": "available",
+        "location": {
+            "lat": 20.97875,
+            "lon": 105.77125
+        },
+        "license_plate": "29C1-12345"
+    }
+]

@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "customer_id": 5,
+        "driver_id": 1,
+        "pickup_location": {
+            "lat": 21.039313,
+            "lon": 105.836687,
+            "address": "L\u0103ng Ch\u1ee7 T\u1ecbch H\u1ed3 Ch\u00ed Minh"
+        },
+        "dropoff_location": {
+            "lat": 21.031562,
+            "lon": 105.840688,
+            "address": "C\u1ed9t C\u1edd H\u00e0 N\u1ed9i"
+        },
+        "status": "completed",
+        "price": 5,
+        "distance": 5.0,
+        "request_time": "22/03/2025 22:51:19",
+        "accept_time": "22/03/2025 22:51:34",
+        "pickup_time": "22/03/2025 22:51:58",
+        "dropoff_time": "22/03/2025 22:52:10",
+        "cancel_time": null,
+        "cancel_reason": null
+    },
+    {
+        "id": 2,
+        "customer_id": 5,
+        "driver_id": 1,
+        "pickup_location": {
+            "lat": 21.039313,
+            "lon": 105.836687,
+            "address": "L\u0103ng Ch\u1ee7 T\u1ecbch H\u1ed3 Ch\u00ed Minh"
+        },
+        "dropoff_location": {
+            "lat": 21.031562,
+            "lon": 105.840688,
+            "address": "C\u1ed9t C\u1edd H\u00e0 N\u1ed9i"
+        },
+        "status": "completed",
+        "price": 5,
+        "distance": 5.0,
+        "request_time": "24/03/2025 20:27:24",
+        "accept_time": "25/03/2025 01:20:55",
+        "pickup_time": "25/03/2025 01:21:46",
+        "dropoff_time": "01/04/2025 22:34:11",
+        "cancel_time": null,
+        "cancel_reason": null
+    },
+    {
+        "id": 3,
+        "customer_id": 4,
+        "driver_id": null,
+        "pickup_location": {
+            "lat": 21.039313,
+            "lon": 105.836687,
+            "address": "L\u0103ng Ch\u1ee7 T\u1ecbch H\u1ed3 Ch\u00ed Minh"
+        },
+        "dropoff_location": {
+            "lat": 21.031562,
+            "lon": 105.840688,
+            "address": "C\u1ed9t C\u1edd H\u00e0 N\u1ed9i"
+        },
+        "status": "pending",
+        "price": 5,
+        "distance": 5.0,
+        "request_time": "24/03/2025 20:27:33",
+        "accept_time": null,
+        "pickup_time": null,
+        "dropoff_time": null,
+        "cancel_time": null,
+        "cancel_reason": null
+    },
+    {
+        "id": 4,
+        "customer_id": 3,
+        "driver_id": null,
+        "pickup_location": {
+            "lat": 21.039313,
+            "lon": 105.836687,
+            "address": "L\u0103ng Ch\u1ee7 T\u1ecbch H\u1ed3 Ch\u00ed Minh"
+        },
+        "dropoff_location": {
+            "lat": 21.031562,
+            "lon": 105.840688,
+            "address": "C\u1ed9t C\u1edd H\u00e0 N\u1ed9i"
+        },
+        "status": "pending",
+        "price": 5,
+        "distance": 5.0,
+        "request_time": "24/03/2025 22:51:36",
+        "accept_time": null,
+        "pickup_time": null,
+        "dropoff_time": null,
+        "cancel_time": null,
+        "cancel_reason": null
+    },
+    {
+        "id": 5,
+        "customer_id": 2,
+        "driver_id": null,
+        "pickup_location": {
+            "lat": 21.039313,
+            "lon": 105.836687,
+            "address": "L\u0103ng Ch\u1ee7 T\u1ecbch H\u1ed3 Ch\u00ed Minh"
+        },
+        "dropoff_location": {
+            "lat": 21.031562,
+            "lon": 105.840688,
+            "address": "C\u1ed9t C\u1edd H\u00e0 N\u1ed9i"
+        },
+        "status": "cancelled",
+        "price": 5,
+        "distance": 5.0,
+        "request_time": "25/03/2025 01:19:09",
+        "accept_time": null,
+        "pickup_time": null,
+        "dropoff_time": null,
+        "cancel_time": "25/03/2025 11:16:41",
+        "cancel_reason": "cancelled by customer"
+    }
+]
